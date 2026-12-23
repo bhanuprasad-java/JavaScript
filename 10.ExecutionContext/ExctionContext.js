@@ -51,12 +51,12 @@ function one() {
 let two = function () {
   let name2 = "Pavan";
   console.log(name2);
-}
+};
 const three = () => {
   const name3 = "Ajit";
   console.log(name3);
-}
-three()
-two()
-one()
+};
+three();
+two();
+one();
 console.log("End");
