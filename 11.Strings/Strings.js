@@ -68,7 +68,7 @@ console.log();
 console.log();
 
 // ! Methods Useful in String :
-// ? 1.toLowerCase() :
+// ! 1.toLowerCase() :
 
 let threater = "PvR";
 console.log(threater.toLowerCase()); // pvr
@@ -78,7 +78,8 @@ console.log(threater.toLowerCase()); // pvr
 console.log(restorent.toUpperCase()); // KRISHNAPATNAM
 
 console.log("");
-// ? 3.at() :
+
+// ! 3.at() :
 // * used to access the index.
 // * also Supports negitive indexes.
 // * if the index is equal or greater then length then it will return undefined.
@@ -86,10 +87,88 @@ console.log("");
 console.log(restorent.at(5)); // n
 console.log(restorent.at(-1)); // m
 
-// ? 4.trim() :
+// ! 4.trim() :
 // * used to remove spaces from String at Start and End .
 // * will not remove spaces from middele.
 
 let space = "   hello         guys    ";
 console.log(space);
 console.log(space.trim());
+
+//!5)slice(startIndex,endIndex)
+// extract a portion of string.
+// startIndex is included where as endIndex is excluded.
+// extraction always takes from left to right side.
+// -ve Index values are accepted (considered from the end).
+// If startIndex is greater than endIndex it returns empty string.
+// doesnt effect original string.
+
+// let icecream = "Chocolate Cone";
+// console.log(icecream.slice(0, 5)) //Choco
+// console.log(icecream.slice(3, 9)) //colate
+// console.log(icecream.slice(1, 1)) //""
+// console.log(icecream.slice(6)) //ate Cone // from 6th index to end of String.
+// console.log(icecream.slice(-9, -1)) //late Con
+// console.log(icecream.slice(-9, 10)) //late
+// console.log(icecream.slice(5, 2)) //""
+// console.log(icecream.slice(-100, 3)) //Cho
+// console.log(icecream)
+
+//!6)substring(startIndex,endIndex)
+// extract a portion of string.
+// startIndex is included where as endIndex is excluded.
+// extraction always takes from left to right side.
+// -ve Index values are converted to zero (0)
+// If startIndex is greater than endIndex it swaps the index.
+// doesnt effect original string.
+
+// let mobile = "Radmi note 9";
+// console.log(mobile.substring(0, 5)); //Radmi
+// console.log(mobile.substring(3, 9)); //mi not
+// console.log(mobile.substring(1, 1)); //""
+// console.log(mobile.substring(6)); //note 9
+// console.log(mobile.substring(-9, -1)); //""
+// console.log(mobile.substring(-9, 10)); //Radmi note
+// console.log(mobile.substring(5, 2)); //dmi
+// console.log(mobile.substring(-100, 3)); //Rad
+// console.log(mobile); //Radmi note 9
+
+//!7)replace(oldString,newString)
+// replaces only the first occurence of old string with a new string
+// replaceAll() - replaces all the occurences of the old string with a new string.
+
+// let something = "I LOVE MYSELF I LOVE MYSELF"
+// console.log(something.replace("LOVE","HATE")) //I HATE MYSELF I LOVE MYSELF
+// console.log(something.replaceAll("LOVE","HATE")) //I HATE MYSELF I HATE MYSELF
+
+//!8)includes(searchString,startIndex)
+// checks weather the given substring is present in the original string or not
+// if present it returns true else returns false.
+// -ve index are converted to zero
+
+// let subject = "Core Java";
+// console.log(subject.includes("r")); //true
+// console.log(subject.includes("z")); //false
+// console.log(subject.includes("re", 2)); //true
+// console.log(subject.includes("re", 3)); //false
+// console.log(subject.includes("ava", -100)); //true
+
+//!9)indexOf(searchString,startIndex)
+// returns the index of the first occurence of a string
+// if present it returns index else returns -1.
+// -ve index are converted to zero
+
+// let subject = "Core Java";
+// console.log(subject.indexOf("r")); //2
+// console.log(subject.indexOf("z")); //-1
+// console.log(subject.indexOf("re", 2)); //2
+// console.log(subject.indexOf("re", 3)); //-1
+// console.log(subject.indexOf("ava", -100)); //6
+// console.log(subject.indexOf("a", 3)); //6
+// console.log(subject.indexOf("a", 7)); //8
+
+//!10)split(separator)
+// divides the string based on the separator and returns output in the form of array
+// let iplTeams = "SRH RCB DC KKR";
+// console.log(iplTeams.split(" ")); //["SRH","RCB","DC","KKR"]
+// console.log(iplTeams.split("R")); //["S","H ","CB DC KK",""]
